@@ -1,5 +1,5 @@
 context:
-  version: "2.2.0"
+  version: "2.2.1"
 
 recipe:
   name: tabicl-suite
@@ -7,7 +7,7 @@ recipe:
 
 source:
   url: https://github.com/soda-inria/tabicl/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: 2d121d2b82d0fd76aab19ad9230ee38404aed11f3bcd5792bc2d5403e2b4d165
+  sha256: df199040d371a4ef91b14c6a9419f19e180f54e7bdedf469915751918adb6d95
 
 build:
   number: 0
